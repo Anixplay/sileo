@@ -1,18 +1,12 @@
-# Sileo Tweaks
+# Custom Lock Widgets — Sileo Repository
 
-A collection of tweaks for [Sileo](https://github.com/Sileo/Sileo).
+APT repository for the **Custom Lock Widgets** tweak. The `.deb` package metadata (including package name, version, architecture, and maintainer) is read from the package itself.
 
-## Repository structure
+## Add the tweak package
 
-- `debs/` — packaged `.deb` files
-- `pool/` — package storage grouped for APT repositories
-- `icons/` — repository and package icons
-- `Packages` — package index
-- `Release` — repository metadata
+1. Add the built `.deb` file to `debs/` and push it to `main`.
+2. The GitHub Actions workflow generates `Packages`, `Packages.gz`, `Packages.bz2`, and `Release`, then publishes them with GitHub Pages.
+3. In repository **Settings → Pages**, set the source to **GitHub Actions** if it is not already enabled.
+4. After the first successful deployment, add this source in Sileo: `https://anixplay.github.io/sileo/`.
 
-## Adding a tweak
-
-1. Build the tweak as a `.deb` package.
-2. Place it in `debs/`.
-3. Generate `Packages` and its compressed variants.
-4. Sign and publish `Release` with repository metadata.
+The repository URL is `https://anixplay.github.io/sileo/`. Package indexes are not committed as placeholders; they are generated from the actual `.deb` files on every publish.
