@@ -1,5 +1,7 @@
 # Custom Lock Widgets — Sileo Repository
 
+![Custom Lock Widgets](icons/IMG_20261004_002345_357.jpg)
+
 APT repository for the **Custom Lock Widgets** tweak. The `.deb` package metadata (including package name, version, architecture, and maintainer) is read from the package itself.
 
 ## Add the repository to Sileo
