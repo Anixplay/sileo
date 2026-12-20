@@ -46,6 +46,9 @@ jobs:
             -o APT::FTPArchive::Release::Label=Custom-Lock-Widgets \
             -o APT::FTPArchive::Release::Suite=stable \
             -o APT::FTPArchive::Release::Codename=ios \
+            -o APT::FTPArchive::Release::Architectures=iphoneos-arm64 \
+            -o APT::FTPArchive::Release::Components=main \
+            -o APT::FTPArchive::Release::Description='Custom Lock Widgets iOS tweaks' \
             release . > Release
 
       - name: Upload Pages artifact
